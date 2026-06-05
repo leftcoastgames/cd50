@@ -46,7 +46,7 @@ func _ready() -> void:
 func _on_initialize() -> void:
 	for sig in trigger_signals:
 		if sig != &"":
-			game.bus_connect(sig, _on_trigger)
+			bus_connect(sig, _on_trigger)
 
 ## --- trigger ---
 
@@ -96,7 +96,7 @@ func _execute_step() -> void:
 	if step.wait_for_signal != &"" and step.wait_count > 0:
 		_signal_fire_count = 0
 		_waiting_for_signal = true
-		game.bus_connect(step.wait_for_signal, _on_sync_signal)
+		bus_connect(step.wait_for_signal, _on_sync_signal)
 	else:
 		_waiting_for_signal = false
 
