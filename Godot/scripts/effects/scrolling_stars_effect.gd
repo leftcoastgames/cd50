@@ -1,8 +1,10 @@
 ## CDScrollingStarsEffect
 ## Creates randomized stars that scroll down
-## configurable size, speed, density
+## configurable size, speed, density, and shape
 
 class_name CDScrollingStarsEffect extends CDEffect
+
+enum StarType { CIRCLE, FOUR_POINT, SIX_POINT }
 
 @export var star_count: int = 100
 @export var min_speed: Vector2 = Vector2(0, 10.0)
@@ -19,6 +21,7 @@ var _positions: Array = []
 var _speeds: Array = []
 var _sizes: Array = []
 var _colors: Array = []
+var _types: Array[int] = []
 
 func _ready() -> void:
 	super._ready()
@@ -46,6 +49,9 @@ func _ready() -> void:
 		
 		var color: Color = star_colors[randi() % star_colors.size()]
 		_colors.append(color)
+		
+		var type: int = randi() % 3 # CIRCLE, FOUR_POINT, or SIX_POINT
+		_types.append(type)
 
 func _process(delta: float) -> void:
 	for index in star_count:
@@ -55,7 +61,7 @@ func _process(delta: float) -> void:
 			_positions[index].x = randf_range(0, effect_width)
 		if _positions[index].x > effect_width:
 			_positions[index].x = 0.0
-			_positions[index].y = randf_range(0, effect_width)
+			_positions[index].y = randf_range(0, effect_height)
 	
 	queue_redraw()
 
@@ -63,4 +69,25 @@ func _draw() -> void:
 	for index in star_count:
 		var size: float = _sizes[index]
 		var half: float = size / 2.0
-		draw_rect(Rect2(_positions[index].x - half, _positions[index].y - half, size, size), _colors[index])
+		var pos: Vector2 = _positions[index]
+		var color: Color = _colors[index]
+		var type: int = _types[index]
+		
+		match type:
+			StarType.CIRCLE:
+				draw_circle(pos, half, color)
+			StarType.FOUR_POINT:
+				_draw_star_shape(pos, half, 4, color)
+			StarType.SIX_POINT:
+				_draw_star_shape(pos, half, 6, color)
+			_:
+				draw_circle(pos, half, color)
+
+func _draw_star_shape(center: Vector2, radius: float, points: int, color: Color) -> void:
+	var pts = PackedVector2Array()
+	var inner_radius = radius * 0.4
+	for i in range(points * 2):
+		var angle = (PI / points) * i - PI / 2
+		var r = radius if i % 2 == 0 else inner_radius
+		pts.append(center + Vector2(cos(angle), sin(angle)) * r)
+	draw_colored_polygon(pts, color)
