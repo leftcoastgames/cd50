@@ -1,9 +1,8 @@
-@tool
-
 ## MarchingOrderBreathe
-## A formation order that animates the formation "breathing" (expanding/contracting).
-## Controls both the spacing scale (grid expansion) and formation offset scale (distance from center).
+## Produces: an animated breathing formation (spacing + offset scale oscillation).
+## Consumes: an array of Vector2i base offsets; emits no signals.
 
+@tool
 class_name MarchingOrderBreathe extends CDMarchingOrder
 
 ## --- exports ---
@@ -19,8 +18,7 @@ class_name MarchingOrderBreathe extends CDMarchingOrder
 ## Multiplies the CDFormation's configured offset from center.
 @export var offset_amplitude: float = 0.0
 
-## --- public methods ---
-
+## Return the configured breathing cycle duration.
 func get_duration() -> float:
 	return spacing_duration
 

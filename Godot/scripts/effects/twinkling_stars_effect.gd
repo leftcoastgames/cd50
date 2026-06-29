@@ -1,7 +1,6 @@
-## CDTwinklingStarsEffect
-## Creates a randomized, non-scrolling star background that twinkles
-## configurable size, density, shape, and twinkle speed
-
+## twinkling_stars_effect.gd
+## Produces: a non-scrolling starfield whose stars twinkle in alpha.
+## Consumes: nothing — self-contained drawing on a CDEffect Node2D.
 class_name CDTwinklingStarsEffect extends CDEffect
 
 enum StarType { CIRCLE, FOUR_POINT, SIX_POINT }
@@ -24,6 +23,7 @@ var _base_colors: Array = []
 var _types: Array[int] = []
 var _phases: Array = []
 
+## Seed star positions, sizes, colors, shapes, and random twinkle phases.
 func _ready() -> void:
 	super._ready()
 	
@@ -46,16 +46,18 @@ func _ready() -> void:
 		var color: Color = star_colors[randi() % star_colors.size()]
 		_base_colors.append(color)
 		
-		var type: int = randi() % 3 # CIRCLE, FOUR_POINT, or SIX_POINT
+		var type: int = randi() % 3 ## CIRCLE, FOUR_POINT, or SIX_POINT
 		_types.append(type)
 		
-		# Random phase so they don't all twinkle in sync
+		## random phase so stars don't all twinkle in sync
 		var phase: float = randf() * TAU
 		_phases.append(phase)
 
+## Request a redraw each frame so twinkle alpha animates.
 func _process(_delta: float) -> void:
 	queue_redraw()
 
+## Draw each star with its alpha modulated by a sine-driven twinkle.
 func _draw() -> void:
 	var time := Time.get_ticks_msec() / 1000.0
 	for index in star_count:
@@ -64,9 +66,9 @@ func _draw() -> void:
 		var pos: Vector2 = _positions[index]
 		var type: int = _types[index]
 		
-		# Calculate twinkle alpha
+		## map a sine wave (0..1) into the configured alpha range
 		var phase = _phases[index]
-		var t = sin(time * twinkle_speed + phase) * 0.5 + 0.5 # Range 0 to 1
+		var t = sin(time * twinkle_speed + phase) * 0.5 + 0.5
 		var alpha = lerpf(min_alpha, max_alpha, t)
 		
 		var color: Color = _base_colors[index]
@@ -82,6 +84,7 @@ func _draw() -> void:
 			_:
 				draw_circle(pos, half, color)
 
+## Build a star polygon by alternating outer/inner radii around the center.
 func _draw_star_shape(center: Vector2, radius: float, points: int, color: Color) -> void:
 	var pts = PackedVector2Array()
 	var inner_radius = radius * 0.4
