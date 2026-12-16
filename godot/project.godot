@@ -35,7 +35,7 @@ window/stretch/mode="canvas_items"
 
 movie_writer/video_quality=0.25
 movie_writer/ogv/encoding_speed=1
-movie_writer/movie_file="~/Videos/test.avi"
+movie_writer/movie_file="user://movies/test.avi"
 
 [editor_plugins]
 

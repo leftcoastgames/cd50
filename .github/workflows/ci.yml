@@ -1,0 +1,31 @@
+name: CI
+
+# CD50's gate: the Godot project imports clean (archive lane — no test
+# suite; the game's gates live in the feel of the cabinet).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  GODOT_VERSION: "4.5.1"
+
+jobs:
+  check:
+    name: check (headless import)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up Godot
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: ${{ env.GODOT_VERSION }}
+      - name: Import resources (headless)
+        run: godot --headless --import --path godot
+
+  secrets:
+    uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
+
+  standards:
+    uses: leftcoastgames/standards/.github/workflows/standards-check.yml@main

@@ -1,3 +1,28 @@
+# LICENSE.ASSETS — CD50 (Arcade Cabinet Collection)
+
+## Original assets by Corey Dunaway — CC BY-SA 4.0
+
+Images, sprites, and creative works authored for CD50 are licensed under
+the Creative Commons Attribution-ShareAlike 4.0 International license
+(the full text follows below; also at
+https://creativecommons.org/licenses/by-sa/4.0/legalcode).
+
+## Third-party assets — their own licenses (NOT covered by the GPL or CC BY-SA)
+
+| Asset | Author | License |
+|:---|:---|:---|
+| Kenney Fonts | Kenney | CC0 Public Domain (`godot/assets/fonts/` license file) |
+| "Hunted by Machines" + "The Devil's Eyes" | Karl Casey / White Bat Audio | CC-BY 4.0 (whitebataudio.com) |
+| "El Manisero" (1928) | Moisés Simons | Public Domain |
+| "Son de la Loma" (1922) | Miguel Matamoros | Public Domain |
+| 8-Bit NES Soundfont | RoyTheRailfanner (musical-artifacts.com/artifacts/8369) | CC-BY 3.0 |
+| Godot Engine | Godot contributors | MIT |
+
+Full music attributions also live in the README.
+
+---
+
+
 Attribution-ShareAlike 4.0 International
 
 =======================================================================

@@ -1,18 +1,25 @@
 # CD50 — Editing Conventions & Rules
 
+**mode: archive**
+
 > **The AI editing quick-reference for this repo.** Rules to follow when editing code + the code-comment standard.
-> For the *why* behind these rules, see **`USAGE.md`**. For the catalogue of what exists, see **`memory-bank/PROJECT_STATUS.md`**.
+> For the *why* behind these rules, see **`USAGE.md`**. For the catalogue of what exists, see **`docs/PROJECT_STATUS.md`**.
+>
+> The universal law lives in `AGENTS.md` (the shared standards file this
+> repo symlinks). This file adds CD50's specifics. CD50 sits in the
+> inactive lane: mode `archive` — read-only plus housekeeping until the
+> human revives it.
 
-**Companion docs:** `USAGE.md` (architecture deep-dive) · `memory-bank/PROJECT_STATUS.md` (catalogue) · `memory-bank/CURRENT_TASK.md` (active work)
+**Companion docs:** `USAGE.md` (architecture deep-dive) · `docs/PROJECT_STATUS.md` (catalogue) · `docs/current_plan.md` (active work)
 
-**Tooling:** Aider auto-reads this file; if not, run `aider --read CONVENTIONS.md`.
+**Tooling:** Cline reads this repo's `.clinerules` → `AGENTS.md` → this file.
 
 ---
 
 ## 1. What the AI may and may not edit
 
 - **Functional code — `.gd` scripts containing game logic, `.tscn` scenes, `project.godot`, and any runtime config — requires explicit permission.** Ask first; never edit on assumption.
-- **Freely editable without permission:** documentation (`.md`), `memory-bank/`, `planning/`, and **code comments** inside existing `.gd` files.
+- **Freely editable without permission:** documentation (`.md`), `docs/`, `planning/`, and **code comments** inside existing `.gd` files.
 - Comments describe existing code only — never hide functional code inside comments, and never comment out dead code (delete it instead).
 - When asked to implement a feature the user hasn't approved, don't write the code — explain the pattern, offer 2–3 approaches, and let the user write it.
 
@@ -22,8 +29,8 @@
 
 Before answering substantive questions or editing:
 
-1. Read `memory-bank/PROJECT_STATUS.md` (codebase truth + catalogue) and `memory-bank/CURRENT_TASK.md` (active work). If either looks outdated, **flag it to the user first.**
-2. **Before editing any component, read that component's category README in `COMBINED_READMES.md`** (exports, lifecycle hooks, exact signals). `COMBINED_READMES.md` is the per-component authoring reference; this file is only the cross-cutting rules.
+1. Read `docs/PROJECT_STATUS.md` (codebase truth + catalogue) and `docs/current_plan.md` (active work). If either looks outdated, **flag it to the user first.**
+2. Component-level authoring references live beside the components (category READMEs under `godot/entities/` and friends); consult the one for whatever you are studying.
 
 ---
 

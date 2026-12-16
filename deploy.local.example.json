@@ -1,0 +1,7 @@
+{
+  "_comment": "SCHEMA — real values live in ~/projects/shared/deploy.local.json (['cd50']). butlerApiKey belongs in shared config ONLY.",
+  "itchUser": "leftcoastgames",
+  "itchGame": "cd50",
+  "itchChannel": "html5",
+  "godotBin": "optional — path to the Godot binary if not the Godots 4.5.1 default"
+}
