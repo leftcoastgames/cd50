@@ -1,6 +1,8 @@
-# CD50 — Editing Conventions & Rules
+# cd50 — Editing Conventions & Rules
 
 **mode: archive**
+
+class: game
 
 > **The AI editing quick-reference for this repo.** Rules to follow when editing code + the code-comment standard.
 > For the *why* behind these rules, see **`USAGE.md`**. For the catalogue of what exists, see **`docs/PROJECT_STATUS.md`**.
