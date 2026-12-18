@@ -1,0 +1,31 @@
+# release-itch.yml — the itch.io release workflow, COMMENTED OUT.
+# The cd50 itch page is dead (ruled 2026-12-18): this stub waits for a
+# revival. To revive: uncomment, confirm the itch target + the
+# BUTLER_API_KEY secret, and re-point deploy.sh. The gate mirrors the
+# repo's import check (GODOT_VERSION stays 4.5.1 until the engine
+# ruling says otherwise).
+#
+# name: Release (itch)
+#
+# on:
+#   push:
+#     tags: ["v*"]
+#
+# jobs:
+#   export:
+#     name: export + butler push
+#     runs-on: ubuntu-latest
+#     steps:
+#       - uses: actions/checkout@v7
+#       - uses: chickensoft-games/setup-godot@v2
+#         with:
+#           version: "4.5.1"
+#       - name: Import resources (headless)
+#         run: godot --headless --import --path godot
+#       - name: Export the web build
+#         run: godot --headless --export-release "Web" --path godot
+#       - name: Butler push (the itch target)
+#         run: |
+#           butler push build/web leftcoastgames/cd50:html5
+#         env:
+#           BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}

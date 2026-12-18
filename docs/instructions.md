@@ -5,16 +5,25 @@
 class: game
 
 > **The AI editing quick-reference for this repo.** Rules to follow when editing code + the code-comment standard.
-> For the *why* behind these rules, see **`USAGE.md`**. For the catalogue of what exists, see **`docs/PROJECT_STATUS.md`**.
+> For the *why* behind these rules, see **`docs/usage.md`**. For the catalogue of what exists, see **`docs/project-status.md`**.
 >
 > The universal law lives in `AGENTS.md` (the shared standards file this
 > repo symlinks). This file adds CD50's specifics. CD50 sits in the
 > inactive lane: mode `archive` — read-only plus housekeeping until the
 > human revives it.
 
-**Companion docs:** `USAGE.md` (architecture deep-dive) · `docs/PROJECT_STATUS.md` (catalogue) · `docs/current_plan.md` (active work)
+**Companion docs:** `docs/usage.md` (architecture deep-dive) · `docs/project-status.md` (catalogue) · `docs/current_plan.md` (active work)
 
 **Tooling:** Cline reads this repo's `.clinerules` → `AGENTS.md` → this file.
+
+## The check verb
+
+```sh
+godot --headless --import --path godot
+```
+
+The archive gate: the Godot project must import clean — the same check
+CI runs. Nothing else applies in archive mode.
 
 ---
 
@@ -31,12 +40,18 @@ class: game
 
 Before answering substantive questions or editing:
 
-1. Read `docs/PROJECT_STATUS.md` (codebase truth + catalogue) and `docs/current_plan.md` (active work). If either looks outdated, **flag it to the user first.**
+1. Read `docs/project-status.md` (codebase truth + catalogue) and `docs/current_plan.md` (active work). If either looks outdated, **flag it to the user first.**
 2. Component-level authoring references live beside the components (category READMEs under `godot/entities/` and friends); consult the one for whatever you are studying.
 
 ---
 
 ## 3. Code Comment Convention (mandatory for every `.gd` edit)
+
+> **Archive grandfather note (2026-12-18):** the `##`-everywhere style
+> below is this repo's own pre-standards house law. It governs HERE;
+> the universal comment law (AGENTS.md §2 — single `#` one-liners in
+> bodies) governs the rest of the fleet. If cd50 ever revives,
+> reconcile to AGENTS.md §2 and drop this note.
 
 1. **All comments start with `##`.** (No `#` line comments, no block comments.)
 2. **Each file opens with exactly 3 lines:** the file/class name · what it produces · what it consumes.
@@ -130,7 +145,7 @@ Godot/scripts/
 └── effects/                  — transient visual effects
 ```
 
-**Full per-folder counts + the class list:** `memory-bank/PROJECT_STATUS.md` (the catalogue).
+**Full per-folder counts + the class list:** `docs/project-status.md` (the catalogue).
 
 ---
 
@@ -186,4 +201,4 @@ Signal system: both buses use **native Godot signals** via `bus_connect()` / `bu
 
 ## 9. Memory-bank maintenance (condensed)
 
-Two files only. **`PROJECT_STATUS.md`** = *what the code IS* — update when a script is added/removed/renamed, a new pattern or anti-pattern emerges, or the architecture shifts (keep the catalogue + count current). **`CURRENT_TASK.md`** = *what we're DOING* — update when the active task, a milestone, ship status, or roadmap changes. Don't update either for uncommitted WIP or opinion/discussion. When unsure: *state* → `PROJECT_STATUS.md`, *activity* → `CURRENT_TASK.md`.
+Two files only. **`docs/project-status.md`** = *what the code IS* — update when a script is added/removed/renamed, a new pattern or anti-pattern emerges, or the architecture shifts (keep the catalogue + count current). **`docs/current_plan.md`** = *what we're DOING* — update when the active task, a milestone, ship status, or roadmap changes. Don't update either for uncommitted WIP or opinion/discussion. When unsure: *state* → `docs/project-status.md`, *activity* → `docs/current_plan.md`.

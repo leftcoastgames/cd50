@@ -1,4 +1,4 @@
-temp
+# ── Build output ───────────────────────────────────────────
 build/
 planning/brainstorming/
 
@@ -6,23 +6,20 @@ planning/brainstorming/
 __pycache__/
 *.pyc
 .venv/
-pythonscripts/
+
+# ── Godot-local junk ───────────────────────────────────────
+godot/temp/
 
 # ── Editor / IDE (local-only, not project config) ──────────
-.vscode/
+.vscode/settings.json
 
 # ── Secrets (NEVER commit API keys) ────────────────────────
 .env
 deploy.local.json
-github*
 EXPERIMENT/
 
 # ── Aider artifacts ────────────────────────────────────────
-.aider.chat.history.md
-.aider.input.history
-.aider.tags.cache.v3/
 .aider*
-d
 
 # ── OS / editor cruft ──────────────────────────────────────
 .DS_Store

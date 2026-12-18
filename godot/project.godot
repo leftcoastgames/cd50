@@ -12,7 +12,7 @@ glowcouldbealargersemi-transparentrectbehindthemainone.Isthatacceptable,orshould
 
 [application]
 
-config/name="CD50"
+config/name="cd50"
 run/main_scene="uid://boo0jvdtkr4xv"
 config/features=PackedStringArray("4.5")
 run/max_fps=60

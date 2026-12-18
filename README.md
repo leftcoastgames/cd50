@@ -6,7 +6,7 @@ CD50's core is its **V2 Composable Architecture**: every game is a `.tscn` assem
 
 The architecture is proven out by **Bug Blaster 2** (a Galaga-style game with capture/rescue and five looping levels), implemented entirely as scene composition.
 
-> **New to the project?** Read **[USAGE.md](USAGE.md)** — the deep-dive guide to how every component category works together, with a full end-to-end walkthrough of Bug Blaster 2.
+> **New to the project?** Read **[docs/usage.md](docs/usage.md)** — the deep-dive guide to how every component category works together, with a full end-to-end walkthrough of Bug Blaster 2.
 
 ---
 
@@ -17,7 +17,7 @@ The architecture is proven out by **Bug Blaster 2** (a Galaga-style game with ca
 3. Open **`Godot/entities/player/bug_blaster_2_player.tscn`** to see how a player is composed: a `PlayerMoveBrain` (intent), a `DirectMovementLeg` (movement), a `GunArm` (fire), and **three `CDBody` behavior sets** (`ActiveBody` / `CapturedBody` / `RescuedBody`) that sleep and wake on signals to produce the capture→rescue→wingman loop — with no code.
 4. Back in the game scene, expand **`Stages/`** to see five `Level#Stage` (`CDStage`) nodes holding all the per-level content. They sleep/wake on signals driven by `StageManager` rules and `SignalManager` sequences — only one level runs at a time even though all five are present.
 
-> Want the full picture (how the buses, blackboard, priority cascade, and object pool make this work)? Jump to **[USAGE.md](USAGE.md)**.
+> Want the full picture (how the buses, blackboard, priority cascade, and object pool make this work)? Jump to **[docs/usage.md](docs/usage.md)**.
 
 ---
 
@@ -35,11 +35,10 @@ The payoff: most "design changes" are inspector edits to data resources (trigger
 
 | Document | What it's for |
 |:---|:---|
-| **[USAGE.md](USAGE.md)** | *Why & how* — the deep architecture guide (buses, priority cascade, component collaboration, worked example) |
-| **CONVENTIONS.md** | *Rules* — AI editing guardrails, the write-before-emit contract, code-comment convention |
-| **memory-bank/PROJECT_STATUS.md** | *Catalogue* — what exists right now (every component, grouped) |
-| **memory-bank/CURRENT_TASK.md** | *Now* — active work + roadmap |
-| **COMBINED_READMES.md** | *Reference* — per-component authoring detail |
+| **[docs/usage.md](docs/usage.md)** | *Why & how* — the deep architecture guide (buses, priority cascade, component collaboration, worked example) |
+| **[docs/instructions.md](docs/instructions.md)** | *Rules* — AI editing guardrails, the write-before-emit contract, code-comment convention |
+| **[docs/project-status.md](docs/project-status.md)** | *Catalogue* — what exists right now (every component, grouped) |
+| **[docs/current_plan.md](docs/current_plan.md)** | *Now* — active work + roadmap |
 
 ---
 
@@ -74,7 +73,7 @@ Godot/
 
 ---
 
-## Tech Stack & Attribution
+## Credits
 
 * **Engine:** [Godot Engine 4.5](https://godotengine.org) (GDScript)
 * **Audio:** 90% procedural synthesis at runtime, with .ogg files for background music. Sound effects are generated in real-time via `AudioStreamGenerator`.
