@@ -13,7 +13,7 @@ no secrets.
 
 Repo specifics:
 
-- **Stack**: Godot 4.5.1 (pinned by the ruling — archived), GDScript;
+- **Stack**: Godot 4.8 (upgraded from the archived 4.5.1 pin, 2026-12-18), GDScript;
   the CD entity-component architecture is documented in
   `docs/usage.md`, the catalogue in `docs/project-status.md`.
 - **Deploy**: the itch page is dead; the release workflow ships as a

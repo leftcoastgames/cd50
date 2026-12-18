@@ -20,8 +20,8 @@ fi
 # shellcheck source=../../standards/deploy/deploy-lib.sh
 . "$LIB"
 
-GODOT_VERSION="4.5.1.stable"
-GODOT_DEFAULT="$HOME/.var/app/io.github.MakovWait.Godots/data/godot/app_userdata/Godots/versions/Godot_v4_5_1-stable_linux_x86_64/Godot_v4.5.1-stable_linux.x86_64"
+GODOT_VERSION="4.8.stable"
+GODOT_DEFAULT="$HOME/.var/app/io.github.MakovWait.Godots/data/godot/app_userdata/Godots/versions/Godot_v4_8-stable_linux_x86_64/Godot_v4.8-stable_linux.x86_64"
 GODOTS_TEMPLATES="$HOME/.var/app/io.github.MakovWait.Godots/data/godot/export_templates"
 HOST_TEMPLATES="$HOME/.local/share/godot/export_templates"
 GODOT_BIN="$(config_get_opt cd50 godotBin)"

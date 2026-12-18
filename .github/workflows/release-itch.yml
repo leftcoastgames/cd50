@@ -2,7 +2,7 @@
 # The cd50 itch page is dead (ruled 2026-12-18): this stub waits for a
 # revival. To revive: uncomment, confirm the itch target + the
 # BUTLER_API_KEY secret, and re-point deploy.sh. The gate mirrors the
-# repo's import check (GODOT_VERSION stays 4.5.1 until the engine
+# repo's import check (GODOT_VERSION follows the fleet's engine law — 4.8)
 # ruling says otherwise).
 #
 # name: Release (itch)
@@ -19,7 +19,7 @@
 #       - uses: actions/checkout@v7
 #       - uses: chickensoft-games/setup-godot@v2
 #         with:
-#           version: "4.5.1"
+#           version: "4.8"
 #       - name: Import resources (headless)
 #         run: godot --headless --import --path godot
 #       - name: Export the web build
