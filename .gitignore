@@ -27,3 +27,9 @@ Thumbs.db
 *.swp
 *.swo
 *~
+nohup.out
+*.log
+.coverage
+.coverage.*
+coverage.xml
+.godot/
