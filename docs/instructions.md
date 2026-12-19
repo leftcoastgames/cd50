@@ -12,7 +12,7 @@ class: game
 > inactive lane: mode `archive` — read-only plus housekeeping until the
 > human revives it.
 
-**Companion docs:** `docs/usage.md` (architecture deep-dive) · `docs/project-status.md` (catalogue) · `docs/current_plan.md` (active work)
+**Companion docs:** `docs/usage.md` (architecture deep-dive) · `docs/project-status.md` (catalogue) · `docs/ROADMAP.md` (the archived horizon; the tracker holds the atoms)
 
 **Tooling:** Cline reads this repo's `.clinerules` → `AGENTS.md` → this file.
 
@@ -40,7 +40,7 @@ CI runs. Nothing else applies in archive mode.
 
 Before answering substantive questions or editing:
 
-1. Read `docs/project-status.md` (codebase truth + catalogue) and `docs/current_plan.md` (active work). If either looks outdated, **flag it to the user first.**
+1. Read `docs/project-status.md` (codebase truth + catalogue) and `docs/ROADMAP.md` (the archived horizon). If either looks outdated, **flag it to the user first.**
 2. Component-level authoring references live beside the components (category READMEs under `godot/entities/` and friends); consult the one for whatever you are studying.
 
 ---
@@ -201,4 +201,4 @@ Signal system: both buses use **native Godot signals** via `bus_connect()` / `bu
 
 ## 9. Memory-bank maintenance (condensed)
 
-Two files only. **`docs/project-status.md`** = *what the code IS* — update when a script is added/removed/renamed, a new pattern or anti-pattern emerges, or the architecture shifts (keep the catalogue + count current). **`docs/current_plan.md`** = *what we're DOING* — update when the active task, a milestone, ship status, or roadmap changes. Don't update either for uncommitted WIP or opinion/discussion. When unsure: *state* → `docs/project-status.md`, *activity* → `docs/current_plan.md`.
+Two files only. **`docs/project-status.md`** = *what the code IS* — update when a script is added/removed/renamed, a new pattern or anti-pattern emerges, or the architecture shifts (keep the catalogue + count current). **Activity** = *what we're DOING* — it lives in the issue tracker (ruled 2026-12-18; `docs/current_plan.md` is the retired stub and `docs/archive/current-plan-v2-port-2026-06-28.md` holds the last plan verbatim). Don't update either for uncommitted WIP or opinion/discussion. When unsure: *state* → `docs/project-status.md`, *activity* → the tracker.
