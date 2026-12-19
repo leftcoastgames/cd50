@@ -4,6 +4,8 @@
 
 class: game
 
+gates: tests stub(#6), map stub(#8), comments stub(#8), a11y stub(#7), credits stub(#9)
+
 > **The AI editing quick-reference for this repo.** Rules to follow when editing code + the code-comment standard.
 > For the *why* behind these rules, see **`docs/usage.md`**. For the catalogue of what exists, see **`docs/project-status.md`**.
 >
@@ -23,7 +25,10 @@ godot --headless --import --path godot
 ```
 
 The archive gate: the Godot project must import clean — the same check
-CI runs. Nothing else applies in archive mode.
+CI runs. The five universal families ride as stubs per the manifest:
+tests (#6), map + comments (#8 — the docstring pass precedes the map),
+a11y (#7), credits (#9 — the V1/V2 asset ledger). The auditors sit in
+`tools/` ready for the hand-rolls; nothing runs them on archived code.
 
 ---
 
