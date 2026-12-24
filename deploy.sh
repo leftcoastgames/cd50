@@ -11,7 +11,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$SCRIPT_DIR/godot"
 BUILD_DIR="$SCRIPT_DIR/build/web"
 
-LIB="$(git -C "$SCRIPT_DIR" rev-parse --show-toplevel 2>/dev/null)/../../standards/deploy/deploy-lib.sh"
+LIB="$(git -C "$SCRIPT_DIR" rev-parse --show-toplevel 2>/dev/null)/../standards/deploy/deploy-lib.sh"
 if [ ! -f "$LIB" ]; then
 	echo "ERROR: the standards tree is not beside this repo." >&2
 	echo "       clone the projects tree, or vendor deploy-lib.sh here." >&2
