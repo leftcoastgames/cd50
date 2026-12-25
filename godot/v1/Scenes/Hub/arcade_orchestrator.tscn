@@ -220,6 +220,7 @@ text = "MODIFIERS"
 label_settings = SubResource("LabelSettings_small")
 
 [node name="ModBtnScopeCreep" type="Button" parent="BootScreen"]
+accessibility_name = "Toggle the scope creep modifier"
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -236,6 +237,7 @@ text = "[   ] SCOPE CREEP"
 alignment = 0
 
 [node name="ModBtnShotgunMode" type="Button" parent="BootScreen"]
+accessibility_name = "Toggle the shotgun mode modifier"
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -252,6 +254,7 @@ text = "[   ] SHOTGUN MODE"
 alignment = 0
 
 [node name="ModBtnOverclockedCPU" type="Button" parent="BootScreen"]
+accessibility_name = "Toggle the overclocked CPU modifier"
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -268,6 +271,7 @@ text = "[   ] OVERCLOCKED CPU"
 alignment = 0
 
 [node name="ModBtnFeatureCreep" type="Button" parent="BootScreen"]
+accessibility_name = "Toggle the feature creep modifier"
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -284,6 +288,7 @@ text = "[   ] FEATURE CREEP"
 alignment = 0
 
 [node name="ModBtnCrunchTime" type="Button" parent="BootScreen"]
+accessibility_name = "Toggle the crunch time modifier"
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
