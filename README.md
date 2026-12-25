@@ -2,6 +2,10 @@
 
 **A Godot 4.5 engine for building arcade games from generic, reusable components — zero game-specific scripts.**
 
+![The CD50 Arcade title screen](docs/assets/hero.png)
+
+![The Made-in-Godot boot splash](docs/assets/boot-splash.png)
+
 [![Documentation Status](https://readthedocs.org/projects/cd50/badge/?version=latest)](https://cd50.readthedocs.io/en/latest/)
 
 Status: production · the archived V1 tree and the V2 composable architecture
