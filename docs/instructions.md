@@ -1,10 +1,8 @@
 # cd50 — Editing Conventions & Rules
 
-**mode: archive**
+class: production game
 
-class: game
-
-gates: tests stub(#6), map stub(#8), comments stub(#8), a11y stub(#7), credits stub(#9)
+gates: tests stub(#6), map stub(#8), comments stub(#8), a11y on, credits stub(#9)
 
 > **The AI editing quick-reference for this repo.** Rules to follow when editing code + the code-comment standard.
 > For the *why* behind these rules, see **`docs/usage.md`**. For the catalogue of what exists, see **`docs/project-status.md`**.
