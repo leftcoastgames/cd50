@@ -2,6 +2,10 @@
 
 **A Godot 4.5 engine for building arcade games from generic, reusable components — zero game-specific scripts.**
 
+[![Documentation Status](https://readthedocs.org/projects/cd50/badge/?version=latest)](https://cd50.readthedocs.io/en/latest/)
+
+Status: production · the archived V1 tree and the V2 composable architecture
+
 CD50's core is its **V2 Composable Architecture**: every game is a `.tscn` assembly of small, single-purpose components, wired together with signals and data resources rather than code. There are **191 reusable components** and no game-specific scripts anywhere in the project. The interesting part isn't the games — it's the runtime that makes composition, signal buses, and a deterministic priority cascade replace traditional per-game logic.
 
 The architecture is proven out by **Bug Blaster 2** (a Galaga-style game with capture/rescue and five looping levels), implemented entirely as scene composition.
