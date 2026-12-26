@@ -1,6 +1,6 @@
 # cd50 — Editing Conventions & Rules
 
-class: production game
+class: in-development game
 
 gates: tests stub(#6), map stub(#8), comments stub(#8), a11y on, credits stub(#9)
 
