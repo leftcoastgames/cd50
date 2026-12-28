@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 env:
   GODOT_VERSION: "4.8"
@@ -14,7 +15,7 @@ env:
 jobs:
   check:
     name: check
-    runs-on: ${{ github.event_name == 'pull_request' && 'ubuntu-latest' || 'self-hosted' }}
+    runs-on: ${{ github.event_name == 'workflow_dispatch' && 'self-hosted' || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v7
       - uses: leftcoastgames/standards/.github/actions/sibling-tools@main
@@ -30,13 +31,13 @@ jobs:
   secrets:
     uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
     with:
-      runner: ${{ github.event_name == 'push' && 'self-hosted' || 'ubuntu-latest' }}
+      runner: ${{ github.event_name == 'workflow_dispatch' && 'self-hosted' || 'ubuntu-latest' }}
 
 
   standards:
     uses: leftcoastgames/standards/.github/workflows/standards-check.yml@main
     with:
-      runner: ${{ github.event_name == 'push' && 'self-hosted' || 'ubuntu-latest' }}
+      runner: ${{ github.event_name == 'workflow_dispatch' && 'self-hosted' || 'ubuntu-latest' }}
 
 
   flow:
