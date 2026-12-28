@@ -7,5 +7,7 @@
 script = ExtResource("1_script")
 stream = ExtResource("2_stream")
 song_title = "El Manisero"
+song_credit = "Moisés Simons (public domain) · arr. Corey Dunaway"
+render_credit = "8-Bit NES Soundfont by RoyTheRailfanner (CC-BY 3.0)"
 song_credit = "Moisés Simons (1928) · Public Domain"
 render_credit = "8-Bit NES Soundfont by RoyTheRailfanner · CC-BY 3.0"

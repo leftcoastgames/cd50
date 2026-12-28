@@ -165,7 +165,7 @@ func _add_status_label() -> void:
 	_status_label.add_theme_font_size_override("font_size", 10)
 	_status_label.z_index = 999
 	add_child(_status_label)
-	_status_label.text = "CRT TUNER — select CRTController to adjust parameters"
+	_status_label.text = "CRT TUNER: select CRTController to adjust parameters"
 
 func _disable_collisions_recursive(node: Node) -> void:
 	for child in node.get_children():
