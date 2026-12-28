@@ -59,21 +59,18 @@ Where everything lives:
 | **[docs/planning/](docs/planning/)** | *History*: the V2 phase plans, how the architecture was built |
 | **[docs/current_plan.md](docs/current_plan.md)** | *Now*: active work + roadmap |
 
+The presentation leans on 90% procedural audio and a custom CRT shader suite.
+
 ## Credits
 
-- **Engine**: [Godot Engine](https://godotengine.org) (GDScript)
-- **Audio**: 90% procedural synthesis at runtime, with .ogg files for background music; sound effects are generated in real time via `AudioStreamGenerator`.
-- **Visuals**: the custom CRT shader suite (barrel warp, chromatic aberration, bloom, vignette, hum bar) plus vector monitor mode with phosphor persistence.
-- **Fonts**: [Kenney](https://kenney.nl) retro pixel fonts, used under the terms in `LICENSE.ASSETS`.
-- **AI toolchain**: Nemotron 3 (architectural planning and design), GLM 4.7 Flash (code edits and incremental changes), DeepSeek V4 Flash (major implementation tasks and refactorings).
+- **Karl Casey @ White Bat Audio**, CC-BY 4.0: two synthesized tracks, "Hunted by Machines" and "The Devil's Eyes"; the full asset-by-asset list lives in LICENSE.ASSETS.
+- **Kenney**, the pack terms: the retro pixel fonts.
+- **RoyTheRailfanner**, CC-BY 3.0: the 8-Bit NES Soundfont the public-domain arrangements render with.
+- **Moisés Simons** and **Miguel Matamoros**: "El Manisero" (1928) and "Son de la Loma" (1922), public domain; arrangements by Corey Dunaway.
 
-Music:
+AI tooling: [GLM](https://z.ai) by z-ai: code and tooling assistance throughout.
 
-- **El Manisero**, Moisés Simons (1928), public domain; arrangement by Corey Dunaway.
-- **Son de la Loma**, Miguel Matamoros (1922), public domain; arrangement by Corey Dunaway.
-- **Hunted by Machines**, [Karl Casey](https://www.youtube.com/@WhiteBatAudio) @ [White Bat Audio](https://whitebataudio.com/), licensed CC-BY 4.0.
-- **The Devil's Eyes**, [Karl Casey](https://www.youtube.com/@WhiteBatAudio) @ [White Bat Audio](https://whitebataudio.com/), licensed CC-BY 4.0.
-- The public-domain arrangements are rendered with [RoyTheRailfanner's 8-Bit NES Soundfont](https://musical-artifacts.com/artifacts/8369), licensed CC-BY 3.0.
+Special thanks to the originals this engine re-creates: Pong (Atari, 1972), Breakout (Atari, 1976), Asteroids (Atari, 1979), Space Invaders (Taito, 1978), Tetris (Alexey Pajitnov, 1984), and Galaga (Namco, 1981).
 
 ## Licenses
 
