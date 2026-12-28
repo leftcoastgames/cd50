@@ -54,7 +54,7 @@ func _show_credit(track: CDMusicTrack) -> void:
 	var top_margin: float = 16.0
 
 	## add title label if track has a title
-	if track.title != "":
+	if track.song_title != "":
 		var title_label := Label.new()
 		title_label.name = "TitleLabel"
 		title_label.label_settings = LabelSettings.new()
@@ -63,7 +63,7 @@ func _show_credit(track: CDMusicTrack) -> void:
 		title_label.label_settings.font_color = Color(1, 1, 1, 0.9)
 		title_label.label_settings.outline_color = Color.BLACK
 		title_label.label_settings.outline_size = 2
-		title_label.text = track.title
+		title_label.text = track.song_title
 		title_label.offset_left = left_margin
 		title_label.offset_top = top_margin
 		title_label.offset_right = left_margin + 600.0
@@ -71,17 +71,17 @@ func _show_credit(track: CDMusicTrack) -> void:
 		_container.add_child(title_label)
 		top_margin += line_height
 
-	## add artist label if track has an artist
-	if track.artist != "":
+	## add the credit label if track carries a credit (the render credit joins inline)
+	if track.song_credit != "":
 		var artist_label := Label.new()
-		artist_label.name = "ArtistLabel"
+		artist_label.name = "CreditLabel"
 		artist_label.label_settings = LabelSettings.new()
 		artist_label.label_settings.font = font
 		artist_label.label_settings.font_size = 24
 		artist_label.label_settings.font_color = Color(1, 1, 1, 0.9)
 		artist_label.label_settings.outline_color = Color.BLACK
 		artist_label.label_settings.outline_size = 2
-		artist_label.text = track.artist
+		artist_label.text = track.song_credit + ("  " + track.render_credit if track.render_credit else "")
 		artist_label.offset_left = left_margin
 		artist_label.offset_top = top_margin
 		artist_label.offset_right = left_margin + 600.0

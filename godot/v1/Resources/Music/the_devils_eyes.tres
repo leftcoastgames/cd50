@@ -7,5 +7,6 @@
 script = ExtResource("1_script")
 stream = ExtResource("2_stream")
 song_title = "The Devil's Eyes"
+song_credit = "Karl Casey @ White Bat Audio"
 song_credit = "Music by Karl Casey @ White Bat Audio"
 render_credit = ""

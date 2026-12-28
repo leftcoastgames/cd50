@@ -20,6 +20,7 @@ The architecture is proven out by **Bug Blaster 2** (a Galaga-style game with ca
 
     godot --headless --import --path godot   # the headless import (CI runs it on 4.8)
     python3 tools/godot_a11y_audit.py --project-dir godot   # the a11y law, over every interactive node
+    python3 tools/phrase_lint.py   # the player-facing copy lock (the authored inventory)
 
 The map, comments, and credits gates are stubs (#6, #8, #9): announced, not yet enforced. markdown_lint skips `godot/` (the naming law cannot bind the generated corpus) and `docs/planning/` (the historical phase names).
 
@@ -68,10 +69,11 @@ Where everything lives:
 
 Music:
 
-- **El Manisero**, Moisés Simons (1928), public domain.
-- **Son de la Loma**, Miguel Matamoros (1922), public domain.
-- Rendered with [RoyTheRailfanner's 8-Bit NES Soundfont](https://musical-artifacts.com/artifacts/8369), licensed CC-BY 3.0.
+- **El Manisero**, Moisés Simons (1928), public domain; arrangement by Corey Dunaway.
+- **Son de la Loma**, Miguel Matamoros (1922), public domain; arrangement by Corey Dunaway.
 - **Hunted by Machines**, [Karl Casey](https://www.youtube.com/@WhiteBatAudio) @ [White Bat Audio](https://whitebataudio.com/), licensed CC-BY 4.0.
+- **The Devil's Eyes**, [Karl Casey](https://www.youtube.com/@WhiteBatAudio) @ [White Bat Audio](https://whitebataudio.com/), licensed CC-BY 4.0.
+- The public-domain arrangements are rendered with [RoyTheRailfanner's 8-Bit NES Soundfont](https://musical-artifacts.com/artifacts/8369), licensed CC-BY 3.0.
 
 ## Licenses
 

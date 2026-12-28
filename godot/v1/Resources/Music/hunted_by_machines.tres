@@ -9,5 +9,6 @@ stream = ExtResource("2_stream")
 loop_start = 46.0
 loop_end = 202.0
 song_title = "Hunted by Machines"
+song_credit = "Karl Casey @ White Bat Audio"
 song_credit = "Music by Karl Casey "
 render_credit = "@ White Bat Audio"

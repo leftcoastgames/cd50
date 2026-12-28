@@ -24,6 +24,8 @@ jobs:
         run: godot --headless --import --path godot
       - name: a11y — the godot audit over every interactive node
         run: python3 tools/godot_a11y_audit.py --project-dir godot
+      - name: phrase lint — the authored player-facing copy lock
+        run: python3 tools/phrase_lint.py
 
   secrets:
     uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main

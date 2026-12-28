@@ -7,5 +7,7 @@
 script = ExtResource("1_script")
 stream = ExtResource("2_stream")
 song_title = "Son de la Loma"
+song_credit = "Miguel Matamoros (public domain) · arr. Corey Dunaway"
+render_credit = "8-Bit NES Soundfont by RoyTheRailfanner (CC-BY 3.0)"
 song_credit = "Miguel Matamoros (1922) · Public Domain"
 render_credit = "8-Bit NES Soundfont by RoyTheRailfanner · CC-BY 3.0"
