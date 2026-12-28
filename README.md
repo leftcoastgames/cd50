@@ -1,6 +1,6 @@
 # CD50
 
-**A Godot 4.5 engine for building arcade games from generic, reusable components, zero game-specific scripts.**
+**A Godot 4.8 engine for building arcade games from generic, reusable components, zero game-specific scripts.**
 
 ![The CD50 Arcade title screen](docs/assets/hero.png)
 
@@ -28,7 +28,7 @@ The map, comments, and credits gates are stubs (#6, #8, #9): announced, not yet 
 
 Quick start:
 
-1. Open the `godot/` folder in **Godot 4.5**.
+1. Open the `godot/` folder in **Godot 4.8**.
 2. Run **`godot/games/bug_blaster_2.tscn`**: that's the whole game; it boots into attract mode, press start to play.
 3. Open **`godot/entities/player/bug_blaster_2_player.tscn`** to see how a player is composed: a `PlayerMoveBrain` (intent), a `DirectMovementLeg` (movement), a `GunArm` (fire), and **three `CDBody` behavior sets** (`ActiveBody` / `CapturedBody` / `RescuedBody`) that sleep and wake on signals to produce the capture-to-rescue-to-wingman loop, with no code.
 4. Back in the game scene, expand **`Stages/`** to see five `Level#Stage` (`CDStage`) nodes holding all the per-level content. They sleep and wake on signals driven by `StageManager` rules and `SignalManager` sequences: only one level runs at a time even though all five are present.
