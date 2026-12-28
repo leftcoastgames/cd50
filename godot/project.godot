@@ -14,7 +14,7 @@ glowcouldbealargersemi-transparentrectbehindthemainone.Isthatacceptable,orshould
 
 config/name="cd50"
 run/main_scene="uid://boo0jvdtkr4xv"
-config/features=PackedStringArray("4.5")
+config/features=PackedStringArray("4.8")
 run/max_fps=60
 config/icon="res://icon.svg"
 
