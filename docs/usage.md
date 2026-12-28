@@ -1,9 +1,9 @@
 # USAGE — The CD50 Architecture
 
 > **The deep guide: how the V2 composable architecture works, and how every component category fits together.**
-> For a list of what exists, see `memory-bank/PROJECT_STATUS.md`.
-> For editing rules, see `CONVENTIONS.md`.
-> For per-component authoring detail, see `COMBINED_READMES.md`.
+> For a list of what exists, see `project-status.md`.
+> For editing rules, see `instructions.md`.
+> For per-component authoring detail, see `planning/`.
 
 ---
 
@@ -18,9 +18,9 @@ This document explains the runtime that makes that possible, then walks through 
 ### How to read this doc set
 - **`README.md`** — front door + quick start.
 - **`USAGE.md`** *(this file)* — the *why* and *how* of the architecture.
-- **`CONVENTIONS.md`** — the *rules* for editing code.
-- **`memory-bank/PROJECT_STATUS.md`** — the *catalogue* of what exists.
-- **`COMBINED_READMES.md`** — per-category authoring reference.
+- **`instructions.md`** — the *rules* for editing code.
+- **`project-status.md`** — the *catalogue* of what exists.
+- **`planning/`** — per-category authoring reference.
 
 ---
 
@@ -378,15 +378,15 @@ The `ScoreCard`/`ScoreManager`/`ScoreThresholdGoal` chain handles scoring (§6.8
 - **Don't free entities mid-game.** Deactivate and return to the pool.
 - **Don't fire win/lose from anywhere but a Goal.**
 
-See `CONVENTIONS.md` for the full editing rules and code-comment standards.
+See `instructions.md` for the full editing rules and code-comment standards.
 
 ---
 
 ## 11. Component Reference Index
 
-For per-component authoring detail (exports, lifecycle hooks, exact signals), jump to the relevant section of `COMBINED_READMES.md`:
+For per-component authoring detail (exports, lifecycle hooks, exact signals), jump to the relevant section of `planning/`:
 
-| Want to know about… | Read the `COMBINED_READMES.md` section |
+| Want to know about… | Read the `planning/` section |
 |:---|:---|
 | Base classes & lifecycle | `cd_entity_component`, `cd_game_component`, `cd_cue_card`, `cd_stage_trapdoor` |
 | Infrastructure | `cd_entity`, `cd_game`, `cd_body`, `cd_stage`, `cd_collision_buffer`, `cd_group_registry`, `cd_object_pool`, `cd_updater`, `cd_sound_bank` |
@@ -403,4 +403,4 @@ For per-component authoring detail (exports, lifecycle hooks, exact signals), ju
 | Speakers / Projectors | `speakers/`, `projectors/` |
 | Resources (triggers, selectors, curves, formations, scalers, audio) | `core/resources/...` |
 
-For the full list of what exists right now, see `memory-bank/PROJECT_STATUS.md`.
+For the full list of what exists right now, see `project-status.md`.
